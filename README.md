@@ -26,8 +26,8 @@ The main objectives are to:
 
 ## 4. Dataset Description
 
-The dataset was obtained from Kaggle and contains 5,000 customer transaction records.
-https://1drv.ms/x/c/8e214ad02734de76/IQC6g8kRvcz5S4qVjozP2iLVAf9_O0NFDPme15Y-dkbF_vw?e=0R6tts
+The dataset used in this project was obtained from Kaggle, under the title Retail Store Sales, uploaded by hassanjameelahmed. It contains 5,000 customer transaction records.
+The dataset is hosted in OneDrive: https://1drv.ms/x/c/8e214ad02734de76/IQC6g8kRvcz5S4qVjozP2iLVAf9_O0NFDPme15Y-dkbF_vw?e=0R6tts
 
 Key variables include:
 
@@ -112,6 +112,20 @@ The analysis revealed several important findings:
 A dashboard was developed in Microsoft Excel to present the key performance indicators and visual findings.
 
 The dashboard provides a consolidated view of customer purchasing behaviour and sales performance, making the results easier to interpret.
+### Sales Dashboard
+![Sales Dashboard](Dashboard1Sales.png)
+
+[View Sales Dashboard PDF](Dashboard1-Sales.pdf)
+
+### Customer Dashboard
+![Customer Dashboard](Dashboard2Customers.png)
+
+[View Customer Dashboard PDF](Dashboard2-Customers.pdf)
+
+### Product Dashboard
+![Product Dashboard](Dashboard3Products.png)
+
+[View Product Dashboard PDF](Dashboard3-Products.pdf)
 
 ## 10. Recommendations
 
