@@ -27,6 +27,7 @@ The main objectives are to:
 ## 4. Dataset Description
 
 The dataset was obtained from Kaggle and contains 5,000 customer transaction records.
+https://1drv.ms/x/c/8e214ad02734de76/IQC6g8kRvcz5S4qVjozP2iLVAf9_O0NFDPme15Y-dkbF_vw?e=0R6tts
 
 Key variables include:
 
